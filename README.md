@@ -8,11 +8,11 @@ Read me
 - Group ID:
 
 ## 2. Members
-| No. | Student ID  |      Name         | Module(s) owned |<br>
-| --- |     -- -    |       ---         |                 |<br>
-| 1   | 263UCC2435R | LIEW TZE CHIEN    |                 |<br>
-| 2   | 263UC243T4  | SKY VOON KAI FUNG |                 |<br>
-| 3   | 263UC245K1  | CHIA WEI EN       |                 |<br>
+| No. | Student ID  |      Name         | Module(s) owned |
+| --- |     ---    |       ---         |       ---       |
+| 1   | 263UCC2435R | LIEW TZE CHIEN    |                 |
+| 2   | 263UC243T4  | SKY VOON KAI FUNG |                 |
+| 3   | 263UC245K1  | CHIA WEI EN       |                 |
 | 4   | 263UC242FR  | Yoong Tze Shiuann |                 |
 
 ## 3. Video
@@ -24,11 +24,11 @@ Read me
 - Compile command:- Run command:
 
 ## 5. Design patterns used
-|-Pattern--------|-Problem it solves-|-Classes involved-|<br>
-|----------------|-------------------|------------------|<br>
-|-Strategy-------|-------------------|------------------|<br>
-|-State----------|-------------------|------------------|<br>
-|-(third pattern)|-------------------|------------------|
+|-Pattern--------|-Problem it solves-|-Classes involved-|
+|----|---|---|
+|Strategy|---|---|
+|State|---|---|
+|(third pattern)|---|---|
 
 ## 6. AI-use statement
 - AI tools used (name and version), or None:
