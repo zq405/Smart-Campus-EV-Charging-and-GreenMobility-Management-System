@@ -21,7 +21,8 @@ Read me
 ## 4. How to build and run
 - JDK version:
 - GUI framework (Swing or JavaFX):
-- Compile command:- Run command:
+- Compile command:
+- Run command:
 
 ## 5. Design patterns used
 |Pattern|Problem it solves|Classes involved|
