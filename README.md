@@ -24,11 +24,11 @@ Read me
 - Compile command:- Run command:
 
 ## 5. Design patterns used
-| Pattern        | Problem it solves | Classes involved |<br>
-|       ---      |       -- -        |      - --        |<br>
-| Strategy       |       -- -        |      - --        |<br>
-| State          |       -- -        |      - --        |<br>
-| (third pattern)|       -- -        |      - --        |
+|_Pattern________|_Problem it solves_|_Classes involved_|<br>
+|________________|___________________|__________________|<br>
+|_Strategy_______|___________________|__________________|<br>
+|_State__________|___________________|__________________|<br>
+|_(third pattern)|___________________|__________________|
 
 ## 6. AI-use statement
 - AI tools used (name and version), or None:
