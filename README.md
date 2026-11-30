@@ -10,7 +10,7 @@ Read me
 ## 2. Members
 | No. | Student ID  |      Name         | Module(s) owned |
 | --- |     ---    |       ---         |       ---       |
-| 1   | 263UCC2435R | LIEW TZE CHIEN    |                 |
+| 1   | 263UC2435R | LIEW TZE CHIEN    |                 |
 | 2   | 263UC243T4  | SKY VOON KAI FUNG |                 |
 | 3   | 263UC245K1  | CHIA WEI EN       |                 |
 | 4   | 263UC242FR  | Yoong Tze Shiuann |                 |
