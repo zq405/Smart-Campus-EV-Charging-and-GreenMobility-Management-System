@@ -24,7 +24,7 @@ Read me
 - Compile command:- Run command:
 
 ## 5. Design patterns used
-|Pattern|-Problem it solves-|-Classes involved-|
+|Pattern|Problem it solves|Classes involved|
 |----|---|---|
 |Strategy|---|---|
 |State|---|---|
