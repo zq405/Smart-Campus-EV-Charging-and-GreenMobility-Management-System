@@ -1,5 +1,3 @@
-Read me
-
 # CCP6224 Lab Exercise: EV Charging System
 
 ## 1. Group details
